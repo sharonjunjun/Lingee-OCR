@@ -1,0 +1,5 @@
+models/
+third_party/
+omnidocbench_eval_*/
+__pycache__/
+*.pyc

@@ -1,0 +1,22 @@
+Lingee-OCR
+Modifications Copyright (c) 2026 Kingdee Software (China) Co., Ltd.
+
+Lingee-OCR is a Derivative Work of OXR-1.0 by Shanghai Shoukou Technology Co., Ltd.
+(上海守扣科技有限公司, SoMark).
+  OXR source:          https://github.com/SoMarkAI/OXR
+  OXR-1.0 weights:     https://huggingface.co/SoMarkAI/OXR-1.0
+
+Changes made to OXR-1.0:
+  - model.safetensors: a LoRA adapter trained for display-formula recognition was merged into
+    the language-model weights of the OXR-1.0 recognition model. Tensor names and shapes are
+    unchanged.
+  - All other files of the OXR-1.0 model repository (configuration, tokenizer, modeling code,
+    layout_analysis/, plugins/) are distributed unchanged.
+  - This code repository contains only deployment and evaluation scripts. It does not include
+    or modify OXR source code; the inference service is built from the official OXR repository
+    at commit b2ee4ac12ed220bf7fefa74951babf0d3b05e766.
+
+Lingee-OCR is distributed under the OXR Open Source License (Apache License 2.0 with additional
+terms), see LICENSE and LICENSE-APACHE-2.0.txt.
+
+Powered by SoMark OXR - https://github.com/SoMarkAI/OXR
