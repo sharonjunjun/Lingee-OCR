@@ -4,6 +4,8 @@
 
 [Hugging Face](https://huggingface.co/sharonjunjun/Lingee-OCR)
 
+**Based on [SoMark OXR-1.0](https://github.com/SoMarkAI/OXR) · [Powered by SoMark OXR](https://github.com/SoMarkAI/OXR)**
+
 Lingee-OCR 是金蝶软件（中国）有限公司多模态算法团队基于 [SoMark OXR-1.0](https://github.com/SoMarkAI/OXR) 改进的文档解析模型，
 用于文档解析的研究和基准评测。它不属于金蝶的任何产品，也不提供托管 API。
 

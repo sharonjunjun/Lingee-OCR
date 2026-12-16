@@ -4,6 +4,8 @@
 
 [Hugging Face](https://huggingface.co/sharonjunjun/Lingee-OCR)
 
+**Based on [SoMark OXR-1.0](https://github.com/SoMarkAI/OXR) · [Powered by SoMark OXR](https://github.com/SoMarkAI/OXR)**
+
 Lingee-OCR is a document parsing model derived from [SoMark OXR-1.0](https://github.com/SoMarkAI/OXR), released by the
 Multimodal Algorithm Team of Kingdee Software (China) Co., Ltd. for document-parsing research and benchmarking.
 It is not part of any Kingdee product, and no hosted API is provided.
