@@ -50,7 +50,7 @@ Lingee-OCR 是金蝶软件（中国）有限公司多模态算法团队基于 [S
 
 ### 在 OmniDocBench 上复现
 
-环境：Linux、Docker、NVIDIA Container Toolkit、支持 BF16 的 NVIDIA 显卡（我们用 H200；三个 vLLM 合计占 75% 显存）、
+环境：Linux、Docker、NVIDIA Container Toolkit、支持 BF16 的 NVIDIA 显卡（上面的结果在 1 张 NVIDIA H200 上测得，建议用 H200 复现；三个 vLLM 合计占 75% 显存）、
 装了 `requests` 的 Python 3。
 
 ```bash

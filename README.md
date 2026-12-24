@@ -53,8 +53,9 @@ from the steps below, 1× NVIDIA H200. Other rows: the
 
 ### Reproduce on OmniDocBench
 
-Requirements: Linux, Docker, NVIDIA Container Toolkit, an NVIDIA GPU with BF16 support (results above measured on H200;
-the three vLLM servers reserve 75% of GPU memory in total), Python 3 with `requests`.
+Requirements: Linux, Docker, NVIDIA Container Toolkit, an NVIDIA GPU with BF16 support (results above measured on one
+NVIDIA H200; we recommend the same GPU for reproduction; the three vLLM servers reserve 75% of GPU memory in total),
+Python 3 with `requests`.
 
 ```bash
 git clone https://github.com/sharonjunjun/Lingee-OCR.git
